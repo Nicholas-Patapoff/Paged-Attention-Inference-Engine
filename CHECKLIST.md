@@ -1,5 +1,12 @@
 # Paged Attention Inference Engine — Progress Checklist
 
+## Setup
+- [x] Docker container with PyTorch + CUDA (pytorch/pytorch:2.11.0-cuda12.8-cudnn9-devel)
+- [x] NVIDIA Container Toolkit configured for GPU passthrough
+- [x] Llama 3.2 1B weights downloaded to ~/.cache/huggingface
+- [x] Volume mount configured for weights and code
+- [ ] VS Code Dev Containers set up for in-container development
+
 ## Section 1: Naive Inference
 - [ ] Load Llama 3.2 1B weights in PyTorch
 - [ ] Implement a single forward pass (no generation loop yet)
